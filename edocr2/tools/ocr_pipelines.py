@@ -380,14 +380,17 @@ class Pipeline:
         return ''
 
     def dimension_criteria(self, img):
-        pred_nor = self.ocr_the_rest(img, 'nor') #Norwegian include a char for the o-slash (Ø and ø) Convinient for the diameter recognition ⌀
-        pred_eng = self.ocr_the_rest(img, 'eng') #However, its performance is worse than english, can't trust it
-        allowed_exceptions_nor = set('''-.»Ø,/!«Æ()Å:'"[];|“?Ö=*Ä”&É<>+$£%—€øåæöéIZNOoPXiLlk \n''')
-        allowed_exceptions_eng = set('''?—!@#~;¢«#_%\&€$»[é]®§¥©‘™="~'£<*“”I|ZNOXiLlk \n''')
-        ok_nor = all(char in set(self.alphabet_dimensions) or char in allowed_exceptions_nor for char in pred_nor)
-        ok_eng = all(char in set(self.alphabet_dimensions) or char in allowed_exceptions_eng for char in pred_eng)
-        if ok_nor or ok_eng or len(pred_eng) < 2 or len(pred_nor) < 2:
-            return True #In any case, any prediction can yet be fully trusted, the edocr recognizer should perform better, if the chars are present
+        # Use English only; remove Norwegian fallback and checks.
+        pred_eng = self.ocr_the_rest(img, 'eng')  # English performs best/stable on our set
+        # Use a raw string to avoid invalid-escape warnings (e.g., '\&')
+        allowed_exceptions_eng = set(r'''?—!@#~;¢«#_%\&€$»[é]®§¥©‘™="~'£<*“”I|ZNOXiLlk \n''')
+        ok_eng = all(
+            (ch in set(self.alphabet_dimensions)) or (ch in allowed_exceptions_eng)
+            for ch in pred_eng
+        )
+        # Accept if the English pass is within the allowed alphabet, or very short (ambiguous) -> let eDOCr recognizer decide later
+        if ok_eng or len(pred_eng) < 2:
+            return True
         return False
                     
     def recognize_dimensions(self, box_groups, img):

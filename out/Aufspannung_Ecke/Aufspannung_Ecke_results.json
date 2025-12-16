@@ -1,0 +1,405 @@
+{
+  "filename": "Aufspannung_Ecke",
+  "dimensions": [
+    {
+      "text": "4x\u23005.8-5.85",
+      "center": {
+        "x": 469,
+        "y": 57
+      }
+    },
+    {
+      "text": "\u230024.0H9",
+      "center": {
+        "x": 89,
+        "y": 823
+      }
+    },
+    {
+      "text": "1A",
+      "center": {
+        "x": 930,
+        "y": 687
+      }
+    },
+    {
+      "text": "5",
+      "center": {
+        "x": 751,
+        "y": 937
+      }
+    }
+  ],
+  "gdts": [
+    {
+      "text": "\u2316|\u23000.5\u24c2|\u24ba\n\u23ca\u23ca|\u23000.2\u24c2|\u24ba",
+      "position": {
+        "x": 177,
+        "y": 524
+      }
+    },
+    {
+      "text": "\u2316|\u23000.4\u24c2|C|\u24ba\u24c2",
+      "position": {
+        "x": 554,
+        "y": 154
+      }
+    },
+    {
+      "text": "\u2316|\u23000.2\u24c1|\u24ba|A\u24c1",
+      "position": {
+        "x": 185,
+        "y": 927
+      }
+    },
+    {
+      "text": "\u2330|0.25\u24c2|\u24ba\u24c2",
+      "position": {
+        "x": 1127,
+        "y": 234
+      }
+    },
+    {
+      "text": "\u25ce|\u23000.1|D|\u24bb",
+      "position": {
+        "x": 1035,
+        "y": 1185
+      }
+    },
+    {
+      "text": "\u2330|04|A\u24c2",
+      "position": {
+        "x": 715,
+        "y": 1125
+      }
+    },
+    {
+      "text": "\u2330|0.1|B\u24c2",
+      "position": {
+        "x": 266,
+        "y": 319
+      }
+    },
+    {
+      "text": "\u23e5|03",
+      "position": {
+        "x": 459,
+        "y": 1243
+      }
+    }
+  ],
+  "tables": [
+    [
+      {
+        "text": "IUNLESS",
+        "position": {
+          "x": 163,
+          "y": 1835
+        }
+      },
+      {
+        "text": "OTHERWISE",
+        "position": {
+          "x": 219,
+          "y": 1835
+        }
+      },
+      {
+        "text": "SPECIFIED:",
+        "position": {
+          "x": 305,
+          "y": 1835
+        }
+      },
+      {
+        "text": "FINISH:",
+        "position": {
+          "x": 429,
+          "y": 1835
+        }
+      },
+      {
+        "text": "DEBURR",
+        "position": {
+          "x": 799,
+          "y": 1834
+        }
+      },
+      {
+        "text": "AND.",
+        "position": {
+          "x": 859,
+          "y": 1834
+        }
+      },
+      {
+        "text": "DIMENSIONS",
+        "position": {
+          "x": 163,
+          "y": 1854
+        }
+      },
+      {
+        "text": "ARE",
+        "position": {
+          "x": 259,
+          "y": 1854
+        }
+      },
+      {
+        "text": "IN",
+        "position": {
+          "x": 292,
+          "y": 1854
+        }
+      },
+      {
+        "text": "MILLIMETERS.",
+        "position": {
+          "x": 311,
+          "y": 1854
+        }
+      },
+      {
+        "text": "BREAK",
+        "position": {
+          "x": 799,
+          "y": 1854
+        }
+      },
+      {
+        "text": "SHARP",
+        "position": {
+          "x": 849,
+          "y": 1854
+        }
+      },
+      {
+        "text": "DO",
+        "position": {
+          "x": 1045,
+          "y": 1846
+        }
+      },
+      {
+        "text": "NOT",
+        "position": {
+          "x": 1074,
+          "y": 1846
+        }
+      },
+      {
+        "text": "SCALE",
+        "position": {
+          "x": 1109,
+          "y": 1846
+        }
+      },
+      {
+        "text": "DRAWING",
+        "position": {
+          "x": 1161,
+          "y": 1846
+        }
+      },
+      {
+        "text": "REVISION",
+        "position": {
+          "x": 1366,
+          "y": 1847
+        }
+      },
+      {
+        "text": "SURFACE",
+        "position": {
+          "x": 162,
+          "y": 1874
+        }
+      },
+      {
+        "text": "FINISH:",
+        "position": {
+          "x": 234,
+          "y": 1874
+        }
+      },
+      {
+        "text": "EDGES",
+        "position": {
+          "x": 799,
+          "y": 1873
+        }
+      },
+      {
+        "text": "TOLERANCES:",
+        "position": {
+          "x": 162,
+          "y": 1894
+        }
+      },
+      {
+        "text": "LINEAR:",
+        "position": {
+          "x": 176,
+          "y": 1913
+        }
+      },
+      {
+        "text": "ANGULAR:",
+        "position": {
+          "x": 175,
+          "y": 1933
+        }
+      },
+      {
+        "text": "pe",
+        "position": {
+          "x": 589,
+          "y": 1961
+        }
+      },
+      {
+        "text": "coop",
+        "position": {
+          "x": 165,
+          "y": 2037
+        }
+      },
+      {
+        "text": "po",
+        "position": {
+          "x": 577,
+          "y": 2024
+        }
+      },
+      {
+        "text": "peevof",
+        "position": {
+          "x": 159,
+          "y": 2057
+        }
+      },
+      {
+        "text": "Pp",
+        "position": {
+          "x": 593,
+          "y": 2057
+        }
+      },
+      {
+        "text": "weg",
+        "position": {
+          "x": 167,
+          "y": 2104
+        }
+      },
+      {
+        "text": "J",
+        "position": {
+          "x": 206,
+          "y": 2091
+        }
+      },
+      {
+        "text": "MATERIAL:",
+        "position": {
+          "x": 596,
+          "y": 2133
+        }
+      },
+      {
+        "text": "DWG",
+        "position": {
+          "x": 946,
+          "y": 2133
+        }
+      },
+      {
+        "text": "NO.",
+        "position": {
+          "x": 990,
+          "y": 2133
+        }
+      },
+      {
+        "text": "oat",
+        "position": {
+          "x": 170,
+          "y": 2137
+        }
+      },
+      {
+        "text": "po",
+        "position": {
+          "x": 209,
+          "y": 2158
+        }
+      },
+      {
+        "text": "S",
+        "position": {
+          "x": 1474,
+          "y": 2170
+        }
+      },
+      {
+        "text": "Nufsoannung_Eck",
+        "position": {
+          "x": 909,
+          "y": 2152
+        }
+      }
+    ]
+  ],
+  "other_info": [
+    {
+      "text": "@11.0 +0.2\n0",
+      "center": {
+        "x": 85,
+        "y": 415
+      }
+    },
+    {
+      "text": "SECTION",
+      "center": {
+        "x": 578,
+        "y": 1411
+      }
+    },
+    {
+      "text": "A-A",
+      "center": {
+        "x": 768,
+        "y": 1421
+      }
+    },
+    {
+      "text": "SCALE 1:2",
+      "center": {
+        "x": 622,
+        "y": 1485
+      }
+    },
+    {
+      "text": "SECTION",
+      "center": {
+        "x": 1137,
+        "y": 919
+      }
+    },
+    {
+      "text": "B-B",
+      "center": {
+        "x": 1321,
+        "y": 929
+      }
+    },
+    {
+      "text": "SCALE 1:2",
+      "center": {
+        "x": 1176,
+        "y": 995
+      }
+    }
+  ]
+}

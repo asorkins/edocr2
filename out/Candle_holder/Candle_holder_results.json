@@ -1,0 +1,509 @@
+{
+  "filename": "Candle_holder",
+  "dimensions": [
+    {
+      "text": "\u230042",
+      "center": {
+        "x": 90,
+        "y": 400
+      }
+    },
+    {
+      "text": "38",
+      "center": {
+        "x": 87,
+        "y": 1008
+      }
+    },
+    {
+      "text": "\u230038",
+      "center": {
+        "x": 439,
+        "y": 1313
+      }
+    },
+    {
+      "text": "1x45\u00b0",
+      "center": {
+        "x": 644,
+        "y": 766
+      }
+    },
+    {
+      "text": "16",
+      "center": {
+        "x": 881,
+        "y": 920
+      }
+    },
+    {
+      "text": "45,0\u00b0",
+      "center": {
+        "x": 739,
+        "y": 1067
+      }
+    },
+    {
+      "text": "1x45\u00b0",
+      "center": {
+        "x": 640,
+        "y": 1251
+      }
+    },
+    {
+      "text": "\u230021,5\u00b10,1",
+      "center": {
+        "x": 953,
+        "y": 1281
+      }
+    },
+    {
+      "text": "60,0\u00b0",
+      "center": {
+        "x": 886,
+        "y": 1513
+      }
+    },
+    {
+      "text": "\u230038H12",
+      "center": {
+        "x": 1161,
+        "y": 686
+      }
+    },
+    {
+      "text": "(25,5)",
+      "center": {
+        "x": 1343,
+        "y": 1345
+      }
+    }
+  ],
+  "gdts": [],
+  "tables": [
+    [
+      {
+        "text": "UNLESS",
+        "position": {
+          "x": 305,
+          "y": 1969
+        }
+      },
+      {
+        "text": "OTHERWISE",
+        "position": {
+          "x": 357,
+          "y": 1969
+        }
+      },
+      {
+        "text": "SPECIFIED,",
+        "position": {
+          "x": 436,
+          "y": 1969
+        }
+      },
+      {
+        "text": "NAME",
+        "position": {
+          "x": 650,
+          "y": 1969
+        }
+      },
+      {
+        "text": "SIGNATURE",
+        "position": {
+          "x": 789,
+          "y": 1969
+        }
+      },
+      {
+        "text": "DATE",
+        "position": {
+          "x": 907,
+          "y": 1969
+        }
+      },
+      {
+        "text": "DIMENSIONS",
+        "position": {
+          "x": 305,
+          "y": 1985
+        }
+      },
+      {
+        "text": "ARE",
+        "position": {
+          "x": 391,
+          "y": 1985
+        }
+      },
+      {
+        "text": "IN",
+        "position": {
+          "x": 420,
+          "y": 1985
+        }
+      },
+      {
+        "text": "MILLIMETERS",
+        "position": {
+          "x": 439,
+          "y": 1985
+        }
+      },
+      {
+        "text": "DRAWN",
+        "position": {
+          "x": 545,
+          "y": 2005
+        }
+      },
+      {
+        "text": "2022-08-26",
+        "position": {
+          "x": 894,
+          "y": 2010
+        }
+      },
+      {
+        "text": "TMPS34/TMPT06",
+        "position": {
+          "x": 1121,
+          "y": 1982
+        }
+      },
+      {
+        "text": "ANGULAR",
+        "position": {
+          "x": 425,
+          "y": 2018
+        }
+      },
+      {
+        "text": "=",
+        "position": {
+          "x": 479,
+          "y": 2008
+        }
+      },
+      {
+        "text": "+",
+        "position": {
+          "x": 491,
+          "y": 2008
+        }
+      },
+      {
+        "text": "\u00b0",
+        "position": {
+          "x": 500,
+          "y": 2008
+        }
+      },
+      {
+        "text": "CHECKED",
+        "position": {
+          "x": 545,
+          "y": 2041
+        }
+      },
+      {
+        "text": "TITLE",
+        "position": {
+          "x": 965,
+          "y": 2044
+        }
+      },
+      {
+        "text": "Ljushallare",
+        "position": {
+          "x": 1188,
+          "y": 2042
+        }
+      },
+      {
+        "text": "SURFACE",
+        "position": {
+          "x": 305,
+          "y": 2062
+        }
+      },
+      {
+        "text": "FINISH",
+        "position": {
+          "x": 366,
+          "y": 2054
+        }
+      },
+      {
+        "text": "7",
+        "position": {
+          "x": 408,
+          "y": 2065
+        }
+      },
+      {
+        "text": "APPROVED",
+        "position": {
+          "x": 545,
+          "y": 2077
+        }
+      },
+      {
+        "text": "HT2022",
+        "position": {
+          "x": 1212,
+          "y": 2085
+        }
+      },
+      {
+        "text": "DO",
+        "position": {
+          "x": 317,
+          "y": 2112
+        }
+      },
+      {
+        "text": "NOT",
+        "position": {
+          "x": 347,
+          "y": 2112
+        }
+      },
+      {
+        "text": "SCALE",
+        "position": {
+          "x": 388,
+          "y": 2112
+        }
+      },
+      {
+        "text": "DRAWING",
+        "position": {
+          "x": 443,
+          "y": 2112
+        }
+      },
+      {
+        "text": "BREAK",
+        "position": {
+          "x": 326,
+          "y": 2144
+        }
+      },
+      {
+        "text": "ALL",
+        "position": {
+          "x": 370,
+          "y": 2144
+        }
+      },
+      {
+        "text": "SHARP",
+        "position": {
+          "x": 396,
+          "y": 2144
+        }
+      },
+      {
+        "text": "EDGES",
+        "position": {
+          "x": 442,
+          "y": 2144
+        }
+      },
+      {
+        "text": "AND",
+        "position": {
+          "x": 486,
+          "y": 2144
+        }
+      },
+      {
+        "text": "REMOVE",
+        "position": {
+          "x": 371,
+          "y": 2160
+        }
+      },
+      {
+        "text": "BURRS",
+        "position": {
+          "x": 428,
+          "y": 2160
+        }
+      },
+      {
+        "text": "SIZE",
+        "position": {
+          "x": 964,
+          "y": 2168
+        }
+      },
+      {
+        "text": "DWG.NO,",
+        "position": {
+          "x": 1039,
+          "y": 2168
+        }
+      },
+      {
+        "text": "REV.",
+        "position": {
+          "x": 1519,
+          "y": 2168
+        }
+      },
+      {
+        "text": "FIRST",
+        "position": {
+          "x": 330,
+          "y": 2176
+        }
+      },
+      {
+        "text": "ANGLE",
+        "position": {
+          "x": 376,
+          "y": 2176
+        }
+      },
+      {
+        "text": "PROJECTION",
+        "position": {
+          "x": 424,
+          "y": 2185
+        }
+      },
+      {
+        "text": "MATERIAL,",
+        "position": {
+          "x": 545,
+          "y": 2185
+        }
+      },
+      {
+        "text": "FINISH",
+        "position": {
+          "x": 755,
+          "y": 2185
+        }
+      },
+      {
+        "text": "A4",
+        "position": {
+          "x": 974,
+          "y": 2177
+        }
+      },
+      {
+        "text": "2022001",
+        "position": {
+          "x": 1200,
+          "y": 2176
+        }
+      },
+      {
+        "text": "SS",
+        "position": {
+          "x": 609,
+          "y": 2211
+        }
+      },
+      {
+        "text": "1914",
+        "position": {
+          "x": 637,
+          "y": 2211
+        }
+      },
+      {
+        "text": "SCALE",
+        "position": {
+          "x": 964,
+          "y": 2228
+        }
+      },
+      {
+        "text": "WEIGHT",
+        "position": {
+          "x": 1096,
+          "y": 2228
+        }
+      },
+      {
+        "text": "SHEET",
+        "position": {
+          "x": 1369,
+          "y": 2228
+        }
+      },
+      {
+        "text": "qo",
+        "position": {
+          "x": 368,
+          "y": 2203
+        }
+      },
+      {
+        "text": "A",
+        "position": {
+          "x": 1019,
+          "y": 2232
+        }
+      },
+      {
+        "text": "1",
+        "position": {
+          "x": 1448,
+          "y": 2233
+        }
+      },
+      {
+        "text": "of",
+        "position": {
+          "x": 1460,
+          "y": 2231
+        }
+      },
+      {
+        "text": "1",
+        "position": {
+          "x": 1490,
+          "y": 2227
+        }
+      }
+    ]
+  ],
+  "other_info": [
+    {
+      "text": "A-",
+      "center": {
+        "x": 394,
+        "y": 791
+      }
+    },
+    {
+      "text": "A~!",
+      "center": {
+        "x": 406,
+        "y": 1222
+      }
+    },
+    {
+      "text": "",
+      "center": {
+        "x": 725,
+        "y": 1723
+      }
+    },
+    {
+      "text": "A-A",
+      "center": {
+        "x": 1182,
+        "y": 1403
+      }
+    }
+  ]
+}
